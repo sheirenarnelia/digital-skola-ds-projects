@@ -130,8 +130,9 @@ def render_overview():
                 st.markdown("**Tech Stack:** " + ", ".join(f"`{t}`" for t in info["tools"]))
 
     st.divider()
-    st.subheader("🔗 Related Links")
+    st.subheader("🔗 Related Links & Live Dashboards")
     st.markdown(
+        "- **Looker Studio BI Dashboard:** [Open Interactive Dashboard](https://datastudio.google.com/u/0/reporting/564ef88b-b2f5-4a44-a765-9e9e9c5c9abc/page/p_zwuslt4d9d)\n"
         "- **GitHub Repository:** [digital-skola-ds-projects](https://github.com/sheirenarnelia/digital-skola-ds-projects)\n"
         "- **HR Promotion Prediction API:** [hr-promotion-api](https://github.com/sheirenarnelia/hr-promotion-api)\n"
         "- **Portfolio Website:** [sheiren-portfolio](https://github.com/sheirenarnelia/sheiren-portfolio)"

@@ -15,6 +15,7 @@ A curated, end-to-end collection of Data Science, Machine Learning, and NLP proj
 | 2 | **Maestro Project** | House Price Prediction (Regression & Feature Engineering) | [`Maestro_House_Price_Prediction.ipynb`](maestro-house-price/Maestro_House_Price_Prediction.ipynb) |
 | 3 | **Wrangler Project** | Used Car Price Analysis (Data Wrangling & EDA) | [`Wrangler_Used_Car_Analysis.ipynb`](wrangler-used-car/Wrangler_Used_Car_Analysis.ipynb) |
 | 4 | **Data Preprocessing Sandbox** | NLP Text Preprocessing & TF-IDF Classification | [`Data_Preprocessing_Sandbox.ipynb`](data-preprocessing-sandbox/Data_Preprocessing_Sandbox.ipynb) |
+| 5 | **Interactive BI Dashboard** | Business Intelligence & Data Visualization (Looker Studio) | [View Live Dashboard](https://datastudio.google.com/u/0/reporting/564ef88b-b2f5-4a44-a765-9e9e9c5c9abc/page/p_zwuslt4d9d) |
 
 ---
 
