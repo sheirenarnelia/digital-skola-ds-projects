@@ -1,13 +1,77 @@
-# Digital Skola — Data Science Projects
+# Digital Skola — Data Science Portfolio
 
-A curated collection of Data Science & Machine Learning sandbox projects completed during the **Digital Skola Data Science Bootcamp** by **Sheiren Arnelia**.
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://share.streamlit.io/)
+[![Python](https://img.shields.io/badge/Python-3.10%2B-blue.svg)](https://www.python.org/)
 
-## Projects
-1. **Conqueror Project I** (`conqueror-project-1/Conqueror_Project_I.ipynb`) — Data Science sandbox project applying statistical analysis and data preprocessing.
-2. **Maestro Project: House Price Prediction** *(pending upload)* — Regression modeling & feature engineering.
-3. **Wrangler Project: Used Car Analysis** *(pending upload)* — Data wrangling, EDA, & pricing analysis.
-4. **Data Preprocessing Sandbox** *(pending upload)* — End-to-end data cleaning & preparation.
+A curated, end-to-end collection of Data Science, Machine Learning, and NLP projects completed during the **Digital Skola Data Science Bootcamp** by **Sheiren Arnelia**, complete with an interactive **Streamlit** portfolio application.
 
-## Related Repository
+---
+
+## 📁 Projects Included
+
+| # | Project | Domain | Notebook |
+|---|---------|--------|----------|
+| 1 | **Conqueror Project I** | Customer Churn Analysis & Classification | [`Conqueror_Project_I.ipynb`](conqueror-project-1/Conqueror_Project_I.ipynb) |
+| 2 | **Maestro Project** | House Price Prediction (Regression & Feature Engineering) | [`Maestro_House_Price_Prediction.ipynb`](maestro-house-price/Maestro_House_Price_Prediction.ipynb) |
+| 3 | **Wrangler Project** | Used Car Price Analysis (Data Wrangling & EDA) | [`Wrangler_Used_Car_Analysis.ipynb`](wrangler-used-car/Wrangler_Used_Car_Analysis.ipynb) |
+| 4 | **Data Preprocessing Sandbox** | NLP Text Preprocessing & TF-IDF Classification | [`Data_Preprocessing_Sandbox.ipynb`](data-preprocessing-sandbox/Data_Preprocessing_Sandbox.ipynb) |
+
+---
+
+## 🗂️ Repository Structure
+
+```text
+digital-skola-ds-projects/
+├── app.py                              # Interactive Streamlit portfolio application
+├── requirements.txt                    # Python dependencies for Streamlit deployment
+├── .streamlit/
+│   └── config.toml                     # Streamlit theme configuration
+├── conqueror-project-1/
+│   ├── Conqueror_Project_I.ipynb
+│   └── README.md
+├── maestro-house-price/
+│   ├── Maestro_House_Price_Prediction.ipynb
+│   └── README.md
+├── wrangler-used-car/
+│   ├── Wrangler_Used_Car_Analysis.ipynb
+│   └── README.md
+├── data-preprocessing-sandbox/
+│   ├── Data_Preprocessing_Sandbox.ipynb
+│   └── README.md
+└── README.md
+```
+
+---
+
+## 🚀 Run Locally
+
+1. **Clone the repository:**
+   ```bash
+   git clone https://github.com/sheirenarnelia/digital-skola-ds-projects.git
+   cd digital-skola-ds-projects
+   ```
+
+2. **Install dependencies:**
+   ```bash
+   pip install -r requirements.txt
+   ```
+
+3. **Launch the Streamlit app:**
+   ```bash
+   streamlit run app.py
+   ```
+
+---
+
+## ☁️ Deploy to Streamlit Community Cloud
+
+1. Push this repository to GitHub.
+2. Go to [share.streamlit.io](https://share.streamlit.io/) and sign in with GitHub.
+3. Click **New app**, select `sheirenarnelia/digital-skola-ds-projects`, branch `main`, and main file path `app.py`.
+4. Click **Deploy**.
+
+---
+
+## 🔗 Related Repositories
 - **HR Promotion Prediction API & Web App:** [hr-promotion-api](https://github.com/sheirenarnelia/hr-promotion-api)
 - **Portfolio Website:** [sheiren-portfolio](https://github.com/sheirenarnelia/sheiren-portfolio)
